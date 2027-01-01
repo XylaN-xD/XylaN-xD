@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "backgroundColor": "#06203f",
+  "foregroundColor": "#eafcff",
+  "strongColor": "#2ff5d0",
+  "weakColor": "#7fb3d5",
+  "radarColor": "#2ff5d0",
+  "contribColors": [
+    "#103a63",
+    "#136f8f",
+    "#17a2a6",
+    "#2ff5d0",
+    "#b4fff0"
+  ],
+  "growingAnimation": true,
+  "fileName": "profile-fathom.svg"
+}
